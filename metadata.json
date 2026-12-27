@@ -1,0 +1,6 @@
+{
+  "name": "AutoApp Studio",
+  "description": "Zero-code ZIP-to-App builder with live mobile preview, auto path bundler, and ready-to-build Android APK & AAB GitHub Actions generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
